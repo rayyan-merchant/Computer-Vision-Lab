@@ -1,0 +1,4 @@
+# Install matching torch and torchvision builds for your CPU/CUDA environment
+torch
+torchvision
+joblib

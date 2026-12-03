@@ -1,0 +1,4 @@
+image_names,cell_type,xmin,xmax,ymin,ymax
+scene.png,square,280,465,50,180
+scene.png,circle,125,195,220,290
+coins.png,circle,55,145,55,145
